@@ -49,7 +49,7 @@ game owns its loop, its threads, and its data.
 | Text | [`freetype`](https://github.com/ferrebar/freetype) | FreeType 2 | **v0.1.0** |
 | Assets | `gltf`, `ktx` | glTF 2.0 in pure Ferron, libktx | planned |
 | Physics | `box2d`, `jolt` | Box2D v3, Jolt via a C wrapper | planned |
-| Audio | `miniaudio` | miniaudio | planned |
+| Audio | `audio` | OpenAL Soft and libsndfile | local prototype |
 | Diagnostics | `renderdoc`, `tracy` | RenderDoc, Tracy | planned |
 
 Plain bindings that any Ferron program can use live in
