@@ -47,7 +47,7 @@ For low-level access, [GLFW](https://pkg.ferron-lang.dev/@ferron-lang/glfw) and 
 ## Examples
 
 - [Counter](https://github.com/ferrebar/desktop/tree/main/examples/counter) shows how to open a window and update the model when a button is clicked.
-- [Mixer](https://github.com/ferrebar/desktop/tree/main/examples/mixer) connects a [volume control](https://pkg.ferron-lang.dev/@ferrebar/mixer) to audio playback.
-- [UI Showcase](https://github.com/ferrebar/studio) demonstrates dockable panels, live theme editing and code previews. Try the [demo](https://pkg.ferron-lang.dev/@ferrebar/studio) or explore its [panel components](https://pkg.ferron-lang.dev/@ferrebar/studio-panels).
+- [Mixer](https://github.com/ferrebar/desktop/tree/main/examples/mixer) connects a [volume control](https://github.com/ferrebar/ui/tree/main/examples/mixer) to audio playback.
+- [UI Showcase](https://github.com/ferrebar/studio) demonstrates dockable panels, live theme editing and code previews. Explore the [panel components](https://github.com/ferrebar/studio/tree/main/panels).
 
-To measure layout, text shaping and rendering time, run the [UI benchmarks](https://pkg.ferron-lang.dev/@ferrebar/ui-bench).
+To measure layout, text shaping and rendering time, run the [UI benchmarks](https://github.com/ferrebar/ui/tree/main/benchmarks).
