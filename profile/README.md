@@ -14,8 +14,9 @@
 
 Ferrebar is to Ferron what [BRUTAL](https://github.com/ahwootech/BRUTAL) is
 to C#: a small set of libraries a game stands on, and nothing it has to
-live inside. There is no editor, no scene graph, and no renderer. Your
-game owns its loop, its threads, and its data.
+live inside. Your game owns its loop, its threads and its data. Pick a renderer or
+record Vulkan commands directly. The same UI components can also run in
+a desktop window.
 
 ## Principles
 
@@ -45,7 +46,11 @@ game owns its loop, its threads, and its data.
 | Graphics | [`ferron-lang/vulkan`](https://github.com/ferron-lang) | Vulkan 1.4 | in Ferron's org |
 | Graphics | `vkx` | device setup, frames, resize and synchronization | tested locally |
 | Graphics | `vma`, `shaderc` | VMA, shaderc | planned |
-| UI | `ui` | draw lists, text, layout and widgets | tested locally |
+| UI | `ui` | keyed components, layout, focus, motion and draw lists | tested locally |
+| UI | `ui_vk` | Vulkan painter, GLSL materials and isolated layers | tested locally |
+| UI | `ui_glfw`, `desktop` | GLFW input, Linux application windows, IME and accessibility | tested locally |
+| Text | `ui_text` | FreeType, HarfBuzz, FriBidi and Fontconfig | tested locally |
+| UI examples | `mixer`, `ui_bench` | shared volume panel and release frame measurements | tested locally |
 | Text | [`freetype`](https://github.com/ferrebar/freetype) | FreeType 2 | **v0.1.0** |
 | Assets | `gltf`, `ktx` | glTF 2.0 in pure Ferron, libktx | planned |
 | Physics | `physics2d`, `physics3d` | Box2D 3.2 and Jolt 5.7 | tested locally |
