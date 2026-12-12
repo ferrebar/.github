@@ -10,10 +10,10 @@
 <p align="center">
   <a href="https://pkg.ferron-lang.dev/@ferrebar">Package registry</a> ·
   <a href="https://github.com/ferrebar/desktop/tree/main/examples/counter">First window</a> ·
-  <a href="https://github.com/ferrebar/studio">Ferrebar Studio</a>
+  <a href="https://pkg.ferron-lang.dev/@ferrebar/ui">Ferrebar UI</a>
 </p>
 
-[![Ferrebar Studio with a music player, editable properties and dockable panels](https://raw.githubusercontent.com/ferrebar/studio/main/studio.png)](https://github.com/ferrebar/studio)
+[![A music player built with Ferrebar UI, with dockable panels and live theme controls](https://ferron-lang.dev/ferrebar-studio.png)](https://pkg.ferron-lang.dev/@ferrebar/ui)
 
 ## Start with a window
 
@@ -27,7 +27,7 @@ anvil add ferrebar/desktop
 
 Anvil downloads packages from [pkg.ferron-lang.dev](https://pkg.ferron-lang.dev/@ferrebar) and records versions and checksums in `anvil.lock`. The import for `ui-kit` is `ui_kit`.
 
-Start with the [counter](https://github.com/ferrebar/desktop/blob/main/examples/counter/src/main.fer) and the [Linux build requirements](https://github.com/ferrebar/desktop#try-it). For a larger example, open [Studio](https://github.com/ferrebar/studio), drag a panel onto the preview to create tabs and select **Code** to inspect the current component.
+Start with the [counter](https://github.com/ferrebar/desktop/blob/main/examples/counter/src/main.fer) and the [Linux build requirements](https://github.com/ferrebar/desktop#try-it).
 
 ## Use the pieces you need
 
@@ -41,6 +41,13 @@ A component produces a scene and typed messages. Your application owns the model
 | Graphics | [Draw](https://pkg.ferron-lang.dev/@ferrebar/draw) · [Draw on Vulkan](https://pkg.ferron-lang.dev/@ferrebar/draw-vk) · [Vulkan helpers](https://pkg.ferron-lang.dev/@ferrebar/vkx) · [3D renderer](https://pkg.ferron-lang.dev/@ferrebar/render3d) |
 | Media | [Assets](https://pkg.ferron-lang.dev/@ferrebar/assets) · [FreeType](https://pkg.ferron-lang.dev/@ferrebar/freetype) · [Audio](https://pkg.ferron-lang.dev/@ferrebar/audio) |
 | Simulation | [2D physics with Box2D](https://pkg.ferron-lang.dev/@ferrebar/physics2d) · [3D physics with Jolt](https://pkg.ferron-lang.dev/@ferrebar/physics3d) |
-| Examples and tools | [Studio](https://pkg.ferron-lang.dev/@ferrebar/studio) · [Studio panels](https://pkg.ferron-lang.dev/@ferrebar/studio-panels) · [Mixer](https://pkg.ferron-lang.dev/@ferrebar/mixer) · [UI benchmarks](https://pkg.ferron-lang.dev/@ferrebar/ui-bench) |
 
 For low-level access, [GLFW](https://pkg.ferron-lang.dev/@ferron-lang/glfw) and [Vulkan](https://pkg.ferron-lang.dev/@ferron-lang/vulkan) are available directly from Ferron.
+
+## Examples
+
+- [Counter](https://github.com/ferrebar/desktop/tree/main/examples/counter) shows how to open a window and update the model when a button is clicked.
+- [Mixer](https://github.com/ferrebar/desktop/tree/main/examples/mixer) connects a [volume control](https://pkg.ferron-lang.dev/@ferrebar/mixer) to audio playback.
+- [UI Showcase](https://github.com/ferrebar/studio) demonstrates dockable panels, live theme editing and code previews. Try the [demo](https://pkg.ferron-lang.dev/@ferrebar/studio) or explore its [panel components](https://pkg.ferron-lang.dev/@ferrebar/studio-panels).
+
+To measure layout, text shaping and rendering time, run the [UI benchmarks](https://pkg.ferron-lang.dev/@ferrebar/ui-bench).
