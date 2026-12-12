@@ -43,13 +43,13 @@ game owns its loop, its threads, and its data.
 |---|---|---|---|
 | Windowing and input | [`ferron-lang/glfw`](https://github.com/ferron-lang) | GLFW 3 | in Ferron's org |
 | Graphics | [`ferron-lang/vulkan`](https://github.com/ferron-lang) | Vulkan 1.4 | in Ferron's org |
-| Graphics | `vkx` | staging uploads, sub-allocators, descriptor pools, pipeline presets | planned |
+| Graphics | `vkx` | device setup, frames, resize and synchronization | tested locally |
 | Graphics | `vma`, `shaderc` | VMA, shaderc | planned |
-| UI | `ui` | our own UI in pure Ferron: draw list, Vulkan renderer, text, layout, widgets | planned |
+| UI | `ui` | draw lists, text, layout and widgets | tested locally |
 | Text | [`freetype`](https://github.com/ferrebar/freetype) | FreeType 2 | **v0.1.0** |
 | Assets | `gltf`, `ktx` | glTF 2.0 in pure Ferron, libktx | planned |
-| Physics | `box2d`, `jolt` | Box2D v3, Jolt via a C wrapper | planned |
-| Audio | `audio` | OpenAL Soft and libsndfile | local prototype |
+| Physics | `physics2d`, `physics3d` | Box2D 3.2 and Jolt 5.7 | tested locally |
+| Audio | `audio` | OpenAL Soft, libsndfile, spatial effects and music streaming | tested locally |
 | Diagnostics | `renderdoc`, `tracy` | RenderDoc, Tracy | planned |
 
 Plain bindings that any Ferron program can use live in
@@ -58,10 +58,9 @@ needs on top of them.
 
 ## Status
 
-Early. Ferron is in alpha and in the middle of self-hosting, and the
-packages above are being built in the order two reference games need
-them: a 3D physics sandbox and a space base-building game whose players
-script their stations in Ferron.
+Ferron is self-hosted and in alpha. The local Chimes sample runs both
+physics engines and turns contacts into spatial sounds. The Relay and
+Gull Point templates can opt into either library independently.
 
 ---
 
